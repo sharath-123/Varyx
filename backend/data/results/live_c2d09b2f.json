@@ -1,0 +1,341 @@
+{
+  "run_id": "c2d09b2f",
+  "mode": "live",
+  "created_at": "2026-11-27T16:17:37.904104+00:00",
+  "evaluation_version": "v2",
+  "results": [
+    {
+      "identity": "varyx_live_c2d09b2f_0002",
+      "question_id": "q003",
+      "question": "What is 17 multiplied by 23?",
+      "variant": "structured",
+      "expected_answers": [
+        "391"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "391",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 147.47,
+        "input_tokens": 88,
+        "output_tokens": 4,
+        "total_tokens": 92
+      }
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0005",
+      "question_id": "q007",
+      "question": "What is the square root of 144?",
+      "variant": "structured",
+      "expected_answers": [
+        "12"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "12",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 145.09,
+        "input_tokens": 88,
+        "output_tokens": 3,
+        "total_tokens": 91
+      }
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0006",
+      "question_id": "q006",
+      "question": "Which HTTP status code indicates that a resource was not found?",
+      "variant": "structured",
+      "expected_answers": [
+        "404"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "404",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 153.42,
+        "input_tokens": 89,
+        "output_tokens": 4,
+        "total_tokens": 93
+      }
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0008",
+      "question_id": "q002",
+      "question": "What is the chemical symbol for gold?",
+      "variant": "structured",
+      "expected_answers": [
+        "Au"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "Au",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 170.29,
+        "input_tokens": 85,
+        "output_tokens": 2,
+        "total_tokens": 87
+      }
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0009",
+      "question_id": "q009",
+      "question": "What is the largest planet in our solar system?",
+      "variant": "structured",
+      "expected_answers": [
+        "Jupiter"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "Jupiter",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 153.39,
+        "input_tokens": 87,
+        "output_tokens": 3,
+        "total_tokens": 90
+      }
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0011",
+      "question_id": "q008",
+      "question": "Who developed the Python programming language?",
+      "variant": "structured",
+      "expected_answers": [
+        "Guido van Rossum"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "Guido van Rossum",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 214.76,
+        "input_tokens": 84,
+        "output_tokens": 6,
+        "total_tokens": 90
+      }
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0012",
+      "question_id": "q009",
+      "question": "What is the largest planet in our solar system?",
+      "variant": "structured",
+      "expected_answers": [
+        "Jupiter"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "Jupiter",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 113.45,
+        "input_tokens": 87,
+        "output_tokens": 3,
+        "total_tokens": 90
+      }
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0014",
+      "question_id": "q008",
+      "question": "Who developed the Python programming language?",
+      "variant": "structured",
+      "expected_answers": [
+        "Guido van Rossum"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "Guido van Rossum",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 170.64,
+        "input_tokens": 84,
+        "output_tokens": 6,
+        "total_tokens": 90
+      }
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0018",
+      "question_id": "q007",
+      "question": "What is the square root of 144?",
+      "variant": "structured",
+      "expected_answers": [
+        "12"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "12",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 147.84,
+        "input_tokens": 88,
+        "output_tokens": 3,
+        "total_tokens": 91
+      }
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0019",
+      "question_id": "q010",
+      "question": "What is the capital of Japan?",
+      "variant": "structured",
+      "expected_answers": [
+        "Tokyo"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "Tokyo",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 162.68,
+        "input_tokens": 84,
+        "output_tokens": 3,
+        "total_tokens": 87
+      }
+    }
+  ],
+  "errors": [
+    {
+      "identity": "varyx_live_c2d09b2f_0001",
+      "question_id": "q006",
+      "error": "'control' is not a valid PromptStrategy"
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0003",
+      "question_id": "q008",
+      "error": "'control' is not a valid PromptStrategy"
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0004",
+      "question_id": "q005",
+      "error": "'control' is not a valid PromptStrategy"
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0007",
+      "question_id": "q002",
+      "error": "'control' is not a valid PromptStrategy"
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0010",
+      "question_id": "q001",
+      "error": "'control' is not a valid PromptStrategy"
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0013",
+      "question_id": "q004",
+      "error": "'control' is not a valid PromptStrategy"
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0015",
+      "question_id": "q009",
+      "error": "'control' is not a valid PromptStrategy"
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0016",
+      "question_id": "q006",
+      "error": "'control' is not a valid PromptStrategy"
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0017",
+      "question_id": "q001",
+      "error": "'control' is not a valid PromptStrategy"
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0020",
+      "question_id": "q005",
+      "error": "'control' is not a valid PromptStrategy"
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0021",
+      "question_id": "q004",
+      "error": "'control' is not a valid PromptStrategy"
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0022",
+      "question_id": "q001",
+      "error": "'control' is not a valid PromptStrategy"
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0023",
+      "question_id": "q004",
+      "error": "'control' is not a valid PromptStrategy"
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0024",
+      "question_id": "q010",
+      "error": "'control' is not a valid PromptStrategy"
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0025",
+      "question_id": "q003",
+      "error": "'control' is not a valid PromptStrategy"
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0026",
+      "question_id": "q003",
+      "error": "'control' is not a valid PromptStrategy"
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0027",
+      "question_id": "q007",
+      "error": "'control' is not a valid PromptStrategy"
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0028",
+      "question_id": "q010",
+      "error": "'control' is not a valid PromptStrategy"
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0029",
+      "question_id": "q002",
+      "error": "'control' is not a valid PromptStrategy"
+    },
+    {
+      "identity": "varyx_live_c2d09b2f_0030",
+      "question_id": "q005",
+      "error": "'control' is not a valid PromptStrategy"
+    }
+  ],
+  "summary": {
+    "run_id": "c2d09b2f",
+    "total_evaluations": 30,
+    "successful_evaluations": 10,
+    "execution_errors": 20,
+    "overall_accuracy": 100.0,
+    "variants": [
+      {
+        "variant": "structured",
+        "samples": 10,
+        "passed": 10,
+        "failed": 0,
+        "accuracy": 100.0,
+        "average_latency_ms": 157.9,
+        "average_tokens": 90.1,
+        "models": {
+          "qwen/qwen3.8-27b": 10
+        }
+      }
+    ]
+  }
+}

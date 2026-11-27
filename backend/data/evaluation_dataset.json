@@ -1,0 +1,62 @@
+[
+  {
+    "id": "q001",
+    "question": "What is the capital of India?",
+    "expected_answers": ["New Delhi"],
+    "category": "geography"
+  },
+  {
+    "id": "q002",
+    "question": "What is the chemical symbol for gold?",
+    "expected_answers": ["Au"],
+    "category": "science"
+  },
+  {
+    "id": "q003",
+    "question": "What is 17 multiplied by 23?",
+    "expected_answers": ["391"],
+    "category": "mathematics"
+  },
+  {
+    "id": "q004",
+    "question": "Which planet is known as the Red Planet?",
+    "expected_answers": ["Mars"],
+    "category": "science"
+  },
+  {
+    "id": "q005",
+    "question": "What is the time complexity of binary search?",
+    "expected_answers": ["O(log n)", "logarithmic"],
+    "category": "programming"
+  },
+  {
+    "id": "q006",
+    "question": "Which HTTP status code indicates that a resource was not found?",
+    "expected_answers": ["404"],
+    "category": "programming"
+  },
+  {
+    "id": "q007",
+    "question": "What is the square root of 144?",
+    "expected_answers": ["12"],
+    "category": "mathematics"
+  },
+  {
+    "id": "q008",
+    "question": "Who developed the Python programming language?",
+    "expected_answers": ["Guido van Rossum"],
+    "category": "programming"
+  },
+  {
+    "id": "q009",
+    "question": "What is the largest planet in our solar system?",
+    "expected_answers": ["Jupiter"],
+    "category": "science"
+  },
+  {
+    "id": "q010",
+    "question": "What is the capital of Japan?",
+    "expected_answers": ["Tokyo"],
+    "category": "geography"
+  }
+]

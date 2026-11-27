@@ -1,0 +1,167 @@
+{
+  "run_id": "0a50c754",
+  "mode": "live",
+  "created_at": "2026-11-27T16:40:51.381796+00:00",
+  "evaluation_version": "v2",
+  "results": [],
+  "errors": [
+    {
+      "identity": "varyx_live_0a50c754_0001",
+      "question_id": "q007",
+      "error": "Identity 'varyx_live_0a50c754_0001' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0002",
+      "question_id": "q002",
+      "error": "Identity 'varyx_live_0a50c754_0002' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0003",
+      "question_id": "q005",
+      "error": "Identity 'varyx_live_0a50c754_0003' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0004",
+      "question_id": "q003",
+      "error": "Identity 'varyx_live_0a50c754_0004' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0005",
+      "question_id": "q002",
+      "error": "Identity 'varyx_live_0a50c754_0005' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0006",
+      "question_id": "q001",
+      "error": "Identity 'varyx_live_0a50c754_0006' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0007",
+      "question_id": "q001",
+      "error": "Identity 'varyx_live_0a50c754_0007' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0008",
+      "question_id": "q010",
+      "error": "Identity 'varyx_live_0a50c754_0008' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0009",
+      "question_id": "q004",
+      "error": "Identity 'varyx_live_0a50c754_0009' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0010",
+      "question_id": "q001",
+      "error": "Identity 'varyx_live_0a50c754_0010' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0011",
+      "question_id": "q006",
+      "error": "Identity 'varyx_live_0a50c754_0011' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0012",
+      "question_id": "q010",
+      "error": "Identity 'varyx_live_0a50c754_0012' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0013",
+      "question_id": "q007",
+      "error": "Identity 'varyx_live_0a50c754_0013' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0014",
+      "question_id": "q009",
+      "error": "Identity 'varyx_live_0a50c754_0014' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0015",
+      "question_id": "q008",
+      "error": "Identity 'varyx_live_0a50c754_0015' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0016",
+      "question_id": "q010",
+      "error": "Identity 'varyx_live_0a50c754_0016' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0017",
+      "question_id": "q005",
+      "error": "Identity 'varyx_live_0a50c754_0017' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0018",
+      "question_id": "q005",
+      "error": "Identity 'varyx_live_0a50c754_0018' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0019",
+      "question_id": "q004",
+      "error": "Identity 'varyx_live_0a50c754_0019' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0020",
+      "question_id": "q006",
+      "error": "Identity 'varyx_live_0a50c754_0020' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0021",
+      "question_id": "q009",
+      "error": "Identity 'varyx_live_0a50c754_0021' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0022",
+      "question_id": "q008",
+      "error": "Identity 'varyx_live_0a50c754_0022' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0023",
+      "question_id": "q004",
+      "error": "Identity 'varyx_live_0a50c754_0023' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0024",
+      "question_id": "q007",
+      "error": "Identity 'varyx_live_0a50c754_0024' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0025",
+      "question_id": "q003",
+      "error": "Identity 'varyx_live_0a50c754_0025' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0026",
+      "question_id": "q009",
+      "error": "Identity 'varyx_live_0a50c754_0026' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0027",
+      "question_id": "q003",
+      "error": "Identity 'varyx_live_0a50c754_0027' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0028",
+      "question_id": "q006",
+      "error": "Identity 'varyx_live_0a50c754_0028' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0029",
+      "question_id": "q002",
+      "error": "Identity 'varyx_live_0a50c754_0029' is not enrolled in a running experiment."
+    },
+    {
+      "identity": "varyx_live_0a50c754_0030",
+      "question_id": "q008",
+      "error": "Identity 'varyx_live_0a50c754_0030' is not enrolled in a running experiment."
+    }
+  ],
+  "summary": {
+    "run_id": "0a50c754",
+    "total_evaluations": 30,
+    "successful_evaluations": 0,
+    "execution_errors": 30,
+    "overall_accuracy": null,
+    "variants": []
+  }
+}

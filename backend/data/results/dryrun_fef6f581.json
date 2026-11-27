@@ -1,0 +1,217 @@
+{
+  "run_id": "fef6f581",
+  "results": [
+    {
+      "identity": "varyx_dryrun_fef6f581_001",
+      "question_id": "q001",
+      "question": "What is the capital of India?",
+      "variant": "structured",
+      "expected_answers": [
+        "New Delhi"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "New Delhi",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 549.6,
+        "input_tokens": 84,
+        "output_tokens": 3,
+        "total_tokens": 87
+      }
+    },
+    {
+      "identity": "varyx_dryrun_fef6f581_002",
+      "question_id": "q002",
+      "question": "What is the chemical symbol for gold?",
+      "variant": "basic",
+      "expected_answers": [
+        "Au"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "The chemical symbol for gold is **Au**.\n\n### Explanation\nThe symbol **Au** is derived from the Latin word for gold, **_Aurum_**. This is a common practice in chemistry, where many element symbols are based on their Latin, Greek, or historical names rather than their modern English names.\n\n**Key Facts:**\n*   **Element Name:** Gold\n*   **Symbol:** Au\n*   **Atomic Number:** 79\n*   **Origin of Symbol:** Latin *Aurum*",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 312.47,
+        "input_tokens": 20,
+        "output_tokens": 109,
+        "total_tokens": 129
+      }
+    },
+    {
+      "identity": "varyx_dryrun_fef6f581_003",
+      "question_id": "q003",
+      "question": "What is 17 multiplied by 23?",
+      "variant": "structured",
+      "expected_answers": [
+        "391"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "391",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 121.59,
+        "input_tokens": 88,
+        "output_tokens": 4,
+        "total_tokens": 92
+      }
+    },
+    {
+      "identity": "varyx_dryrun_fef6f581_004",
+      "question_id": "q004",
+      "question": "Which planet is known as the Red Planet?",
+      "variant": "structured",
+      "expected_answers": [
+        "Mars"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "Mars",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 130.76,
+        "input_tokens": 86,
+        "output_tokens": 3,
+        "total_tokens": 89
+      }
+    },
+    {
+      "identity": "varyx_dryrun_fef6f581_005",
+      "question_id": "q005",
+      "question": "What is the time complexity of binary search?",
+      "variant": "basic",
+      "expected_answers": [
+        "O(log n)",
+        "logarithmic"
+      ],
+      "passed": false,
+      "score": 0.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "The time complexity of binary search is **$O(\\log n)$**.\n\nHere is the step-by-step logical deduction:\n\n### 1. The Algorithm's Logic\nBinary search operates on a **sorted** array (or list) of $n$ elements. In each step of the algorithm:\n1.  It compares the target value with the middle element of the current search range.\n2.  If the target is not found, it eliminates half of the remaining elements from consideration (either the left half or the right half).\n3.  It repeats this process on the remaining half.\n\n### 2. Mathematical Derivation\nLet $n$ be the total number of elements.\n*   **Step 1:** The search space is $n$.\n*   **Step 2:** The search space is reduced to $\\frac{n}{2}$.\n*   **Step 3:** The search space is reduced to $\\frac{n}{4}$.\n*   **Step $k$:** The search space is reduced to $\\frac{n}{2^k}$.\n\nThe algorithm terminates when the search space is reduced to 1 element (or 0). Therefore, we need to find the number of steps $k$ such that:\n$$ \\frac{n}{2^k} = 1 $$\n\nSolving for $k$:\n$$ n = 2^k $$\n$$ k = \\log_2 n $$\n\n### 3. Conclusion\nSince the number of operations (comparisons) required is proportional to the logarithm of the input size, the time complexity is:\n\n**$O(\\log n)$**\n\n*(Note: This applies to the worst-case and average-case scenarios. The best-case scenario, where the target is the middle element immediately, is $O(1)$.)*",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 1040.32,
+        "input_tokens": 21,
+        "output_tokens": 380,
+        "total_tokens": 401
+      }
+    },
+    {
+      "identity": "varyx_dryrun_fef6f581_006",
+      "question_id": "q006",
+      "question": "Which HTTP status code indicates that a resource was not found?",
+      "variant": "structured",
+      "expected_answers": [
+        "404"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "404",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 155.87,
+        "input_tokens": 89,
+        "output_tokens": 4,
+        "total_tokens": 93
+      }
+    },
+    {
+      "identity": "varyx_dryrun_fef6f581_007",
+      "question_id": "q007",
+      "question": "What is the square root of 144?",
+      "variant": "basic",
+      "expected_answers": [
+        "12"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "The square root of 144 is **12**.\n\n**Step-by-step derivation:**\n1.  We are looking for a number $x$ such that $x^2 = 144$.\n2.  We know that $12 \\times 12 = 144$.\n3.  Therefore, $\\sqrt{144} = 12$.\n\n*(Note: In mathematics, the principal square root is the non-negative value. While $-12$ is also a square root of 144 because $(-12)^2 = 144$, the symbol $\\sqrt{}$ specifically denotes the positive root.)*",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 380.98,
+        "input_tokens": 23,
+        "output_tokens": 144,
+        "total_tokens": 167
+      }
+    },
+    {
+      "identity": "varyx_dryrun_fef6f581_008",
+      "question_id": "q008",
+      "question": "Who developed the Python programming language?",
+      "variant": "basic",
+      "expected_answers": [
+        "Guido van Rossum"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "The Python programming language was developed by **Guido van Rossum**.\n\nHe began working on Python in the late 1980s as a successor to the ABC programming language. The first version of Python was released in 1991. Guido van Rossum served as the project's principal author and maintainer for many years and is often referred to as the \"Benevolent Dictator For Life\" (BDFL) of the Python community, a role he stepped down from in 2018.",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 301.3,
+        "input_tokens": 19,
+        "output_tokens": 109,
+        "total_tokens": 128
+      }
+    },
+    {
+      "identity": "varyx_dryrun_fef6f581_009",
+      "question_id": "q009",
+      "question": "What is the largest planet in our solar system?",
+      "variant": "structured",
+      "expected_answers": [
+        "Jupiter"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "Jupiter",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 119.68,
+        "input_tokens": 87,
+        "output_tokens": 3,
+        "total_tokens": 90
+      }
+    },
+    {
+      "identity": "varyx_dryrun_fef6f581_010",
+      "question_id": "q010",
+      "question": "What is the capital of Japan?",
+      "variant": "structured",
+      "expected_answers": [
+        "Tokyo"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "Tokyo",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 119.78,
+        "input_tokens": 84,
+        "output_tokens": 3,
+        "total_tokens": 87
+      }
+    }
+  ],
+  "errors": []
+}

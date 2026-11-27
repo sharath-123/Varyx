@@ -1,0 +1,217 @@
+{
+  "run_id": "e9d33e78",
+  "results": [
+    {
+      "identity": "varyx_dryrun_e9d33e78_001",
+      "question_id": "q001",
+      "question": "What is the capital of India?",
+      "variant": "structured",
+      "expected_answers": [
+        "New Delhi"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "New Delhi",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 287.39,
+        "input_tokens": 84,
+        "output_tokens": 3,
+        "total_tokens": 87
+      }
+    },
+    {
+      "identity": "varyx_dryrun_e9d33e78_002",
+      "question_id": "q002",
+      "question": "What is the chemical symbol for gold?",
+      "variant": "structured",
+      "expected_answers": [
+        "Au"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "Au",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 113.65,
+        "input_tokens": 85,
+        "output_tokens": 2,
+        "total_tokens": 87
+      }
+    },
+    {
+      "identity": "varyx_dryrun_e9d33e78_003",
+      "question_id": "q003",
+      "question": "What is 17 multiplied by 23?",
+      "variant": "structured",
+      "expected_answers": [
+        "391"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "391",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 194.8,
+        "input_tokens": 88,
+        "output_tokens": 4,
+        "total_tokens": 92
+      }
+    },
+    {
+      "identity": "varyx_dryrun_e9d33e78_004",
+      "question_id": "q004",
+      "question": "Which planet is known as the Red Planet?",
+      "variant": "structured",
+      "expected_answers": [
+        "Mars"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "Mars",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 119.92,
+        "input_tokens": 86,
+        "output_tokens": 3,
+        "total_tokens": 89
+      }
+    },
+    {
+      "identity": "varyx_dryrun_e9d33e78_005",
+      "question_id": "q005",
+      "question": "What is the time complexity of binary search?",
+      "variant": "structured",
+      "expected_answers": [
+        "O(log n)",
+        "logarithmic"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "The time complexity of binary search is **O(log n)**, where *n* is the number of elements in the sorted array.\n\nThis is because, in each step, the search space is halved, leading to logarithmic growth relative to the input size.",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 215.43,
+        "input_tokens": 86,
+        "output_tokens": 54,
+        "total_tokens": 140
+      }
+    },
+    {
+      "identity": "varyx_dryrun_e9d33e78_006",
+      "question_id": "q006",
+      "question": "Which HTTP status code indicates that a resource was not found?",
+      "variant": "basic",
+      "expected_answers": [
+        "404"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "The HTTP status code that indicates a resource was not found is **404**.\n\n### Explanation:\n- **404 Not Found**: This status code is returned by the server when it cannot find the requested resource at the specified URL. It is one of the most common HTTP error codes.\n\n### Other Related Status Codes:\n- **400 Bad Request**: The server cannot process the request due to client error.\n- **401 Unauthorized**: Authentication is required and has failed or not been provided.\n- **403 Forbidden**: The server understood the request but refuses to authorize it.\n- **500 Internal Server Error**: The server encountered an unexpected condition that prevented it from fulfilling the request.\n\nSo, the correct answer is **404**.",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 605.49,
+        "input_tokens": 24,
+        "output_tokens": 163,
+        "total_tokens": 187
+      }
+    },
+    {
+      "identity": "varyx_dryrun_e9d33e78_007",
+      "question_id": "q007",
+      "question": "What is the square root of 144?",
+      "variant": "basic",
+      "expected_answers": [
+        "12"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "The square root of 144 is **12**.\n\n**Step-by-step derivation:**\n1.  We are looking for a number $x$ such that $x^2 = 144$.\n2.  We know that $12 \\times 12 = 144$.\n3.  Therefore, $\\sqrt{144} = 12$.\n\n*(Note: In mathematics, the principal square root is the non-negative value. While $-12$ is also a square root of 144 because $(-12)^2 = 144$, the symbol $\\sqrt{}$ specifically denotes the positive root.)*",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 403.41,
+        "input_tokens": 23,
+        "output_tokens": 144,
+        "total_tokens": 167
+      }
+    },
+    {
+      "identity": "varyx_dryrun_e9d33e78_008",
+      "question_id": "q008",
+      "question": "Who developed the Python programming language?",
+      "variant": "basic",
+      "expected_answers": [
+        "Guido van Rossum"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "The Python programming language was developed by **Guido van Rossum**.\n\nHe began working on Python in the late 1980s as a successor to the ABC programming language. The first version of Python was released in 1991. Guido van Rossum served as the project's principal author and maintainer for many years and is often referred to as the \"Benevolent Dictator For Life\" (BDFL) of the Python community, a role he stepped down from in 2018.",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 324.09,
+        "input_tokens": 19,
+        "output_tokens": 109,
+        "total_tokens": 128
+      }
+    },
+    {
+      "identity": "varyx_dryrun_e9d33e78_009",
+      "question_id": "q009",
+      "question": "What is the largest planet in our solar system?",
+      "variant": "structured",
+      "expected_answers": [
+        "Jupiter"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "Jupiter",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 180.07,
+        "input_tokens": 87,
+        "output_tokens": 3,
+        "total_tokens": 90
+      }
+    },
+    {
+      "identity": "varyx_dryrun_e9d33e78_010",
+      "question_id": "q010",
+      "question": "What is the capital of Japan?",
+      "variant": "basic",
+      "expected_answers": [
+        "Tokyo"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "The capital of Japan is **Tokyo**.",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 139.16,
+        "input_tokens": 19,
+        "output_tokens": 10,
+        "total_tokens": 29
+      }
+    }
+  ],
+  "errors": []
+}

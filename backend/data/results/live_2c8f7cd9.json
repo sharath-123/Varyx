@@ -1,0 +1,167 @@
+{
+  "run_id": "2c8f7cd9",
+  "mode": "live",
+  "created_at": "2026-11-27T16:35:02.231138+00:00",
+  "evaluation_version": "v2",
+  "results": [],
+  "errors": [
+    {
+      "identity": "varyx_live_2c8f7cd9_0001",
+      "question_id": "q001",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0002",
+      "question_id": "q003",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0003",
+      "question_id": "q010",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0004",
+      "question_id": "q004",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0005",
+      "question_id": "q001",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0006",
+      "question_id": "q001",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0007",
+      "question_id": "q003",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0008",
+      "question_id": "q008",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0009",
+      "question_id": "q009",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0010",
+      "question_id": "q003",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0011",
+      "question_id": "q008",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0012",
+      "question_id": "q008",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0013",
+      "question_id": "q004",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0014",
+      "question_id": "q009",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0015",
+      "question_id": "q002",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0016",
+      "question_id": "q005",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0017",
+      "question_id": "q002",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0018",
+      "question_id": "q006",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0019",
+      "question_id": "q007",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0020",
+      "question_id": "q006",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0021",
+      "question_id": "q005",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0022",
+      "question_id": "q007",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0023",
+      "question_id": "q009",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0024",
+      "question_id": "q010",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0025",
+      "question_id": "q005",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0026",
+      "question_id": "q002",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0027",
+      "question_id": "q010",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0028",
+      "question_id": "q004",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0029",
+      "question_id": "q007",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    },
+    {
+      "identity": "varyx_live_2c8f7cd9_0030",
+      "question_id": "q006",
+      "error": "Feature does not exist: prompt_strategy_v2"
+    }
+  ],
+  "summary": {
+    "run_id": "2c8f7cd9",
+    "total_evaluations": 30,
+    "successful_evaluations": 0,
+    "execution_errors": 30,
+    "overall_accuracy": null,
+    "variants": []
+  }
+}

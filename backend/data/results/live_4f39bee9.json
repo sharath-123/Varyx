@@ -1,0 +1,375 @@
+{
+  "run_id": "4f39bee9",
+  "mode": "live",
+  "created_at": "2026-11-27T16:48:05.464994+00:00",
+  "evaluation_version": "v2",
+  "results": [
+    {
+      "identity": "varyx_live_4f39bee9_0003",
+      "question_id": "q009",
+      "question": "What is the largest planet in our solar system?",
+      "variant": "basic",
+      "expected_answers": [
+        "Jupiter"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "The largest planet in our solar system is **Jupiter**.\n\n### Key Facts:\n- **Size**: Jupiter has a diameter of about 139,820 kilometers (86,881 miles), making it more than 11 times wider than Earth.\n- **Mass**: It is approximately 318 times more massive than Earth.\n- **Composition**: It is a gas giant, composed mostly of hydrogen and helium.\n- **Comparison**: Jupiter is so large that all the other planets in the solar system combined would fit inside it.\n\nJupiter is the fifth planet from the Sun and is easily identifiable by its prominent Great Red Spot, a giant storm that has been raging for centuries.",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 412.83,
+        "input_tokens": 22,
+        "output_tokens": 150,
+        "total_tokens": 172
+      }
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0008",
+      "question_id": "q010",
+      "question": "What is the capital of Japan?",
+      "variant": "basic",
+      "expected_answers": [
+        "Tokyo"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "The capital of Japan is **Tokyo**.",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 155.63,
+        "input_tokens": 19,
+        "output_tokens": 10,
+        "total_tokens": 29
+      }
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0009",
+      "question_id": "q001",
+      "question": "What is the capital of India?",
+      "variant": "basic",
+      "expected_answers": [
+        "New Delhi"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "The capital of India is **New Delhi**.\n\nWhile \"Delhi\" is often used colloquially to refer to the entire National Capital Territory (NCT) of Delhi, **New Delhi** is the specific district within it that serves as the official seat of the Government of India, housing the President's House (Rashtrapati Bhavan), the Parliament House, and the Prime Minister's Office.",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 280.66,
+        "input_tokens": 19,
+        "output_tokens": 83,
+        "total_tokens": 102
+      }
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0011",
+      "question_id": "q007",
+      "question": "What is the square root of 144?",
+      "variant": "basic",
+      "expected_answers": [
+        "12"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "To find the square root of 144, we need to determine a number that, when multiplied by itself, equals 144.\n\n**Step-by-step deduction:**\n\n1.  We are looking for a number $x$ such that $x^2 = 144$.\n2.  Let's test integers close to the expected value. We know that $10^2 = 100$ and $20^2 = 400$, so the answer lies between 10 and 20.\n3.  Since 144 ends in the digit 4, the square root must end in either 2 or 8 (because $2 \\times 2 = 4$ and $8 \\times 8 = 64$).\n4.  Let's test 12:\n    $$12 \\times 12 = (10 + 2) \\times 12 = 120 + 24 = 144$$\n5.  Therefore, $12^2 = 144$.\n\n**Conclusion:**\n\nThe principal (positive) square root of 144 is **12**.\n\n*(Note: In mathematics, the equation $x^2 = 144$ has two solutions: $12$ and $-12$. However, when asking for \"the square root\" without specifying context, the principal positive root is the standard answer.)*",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 606.93,
+        "input_tokens": 23,
+        "output_tokens": 314,
+        "total_tokens": 337
+      }
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0012",
+      "question_id": "q004",
+      "question": "Which planet is known as the Red Planet?",
+      "variant": "basic",
+      "expected_answers": [
+        "Mars"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "The planet known as the **Red Planet** is **Mars**.\n\n### Reasoning:\n1.  **Surface Composition**: Mars appears red because its surface is rich in **iron oxide** (rust).\n2.  **Atmospheric Scattering**: The fine dust in Mars' atmosphere also scatters light in a way that enhances the reddish hue when viewed from Earth.\n3.  **Nickname Origin**: Due to this distinct color, it has been historically referred to as the \"Red Planet\" in astronomy and popular culture.\n\n**Final Answer:** Mars",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 352.79,
+        "input_tokens": 21,
+        "output_tokens": 118,
+        "total_tokens": 139
+      }
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0013",
+      "question_id": "q003",
+      "question": "What is 17 multiplied by 23?",
+      "variant": "basic",
+      "expected_answers": [
+        "391"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "To calculate $17 \\times 23$, we can break down the multiplication using the distributive property:\n\n$$\n17 \\times 23 = 17 \\times (20 + 3)\n$$\n\nFirst, multiply 17 by 20:\n$$\n17 \\times 20 = 340\n$$\n\nNext, multiply 17 by 3:\n$$\n17 \\times 3 = 51\n$$\n\nFinally, add the two results together:\n$$\n340 + 51 = 391\n$$\n\n**Answer:** 391",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 317.6,
+        "input_tokens": 23,
+        "output_tokens": 138,
+        "total_tokens": 161
+      }
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0014",
+      "question_id": "q003",
+      "question": "What is 17 multiplied by 23?",
+      "variant": "basic",
+      "expected_answers": [
+        "391"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "To calculate $17 \\times 23$, we can break down the multiplication using the distributive property:\n\n$$\n17 \\times 23 = 17 \\times (20 + 3)\n$$\n\nFirst, multiply 17 by 20:\n$$\n17 \\times 20 = 340\n$$\n\nNext, multiply 17 by 3:\n$$\n17 \\times 3 = 51\n$$\n\nFinally, add the two results together:\n$$\n340 + 51 = 391\n$$\n\n**Answer:** 391",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 329.58,
+        "input_tokens": 23,
+        "output_tokens": 138,
+        "total_tokens": 161
+      }
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0022",
+      "question_id": "q001",
+      "question": "What is the capital of India?",
+      "variant": "basic",
+      "expected_answers": [
+        "New Delhi"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "The capital of India is **New Delhi**.\n\nWhile \"Delhi\" is often used colloquially to refer to the entire National Capital Territory (NCT) of Delhi, **New Delhi** is the specific district within it that serves as the official seat of the Government of India, housing the President's House (Rashtrapati Bhavan), the Parliament House, and the Prime Minister's Office.",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 524.37,
+        "input_tokens": 19,
+        "output_tokens": 83,
+        "total_tokens": 102
+      }
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0023",
+      "question_id": "q002",
+      "question": "What is the chemical symbol for gold?",
+      "variant": "basic",
+      "expected_answers": [
+        "Au"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "The chemical symbol for gold is **Au**.\n\n### Explanation\nThe symbol **Au** is derived from the Latin word for gold, **_Aurum_**. This is a common practice in chemistry, where many element symbols are based on their Latin, Greek, or historical names rather than their modern English names.\n\n**Key Facts:**\n*   **Element Name:** Gold\n*   **Symbol:** Au\n*   **Atomic Number:** 79\n*   **Origin of Symbol:** Latin *Aurum*",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 330.37,
+        "input_tokens": 20,
+        "output_tokens": 109,
+        "total_tokens": 129
+      }
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0026",
+      "question_id": "q006",
+      "question": "Which HTTP status code indicates that a resource was not found?",
+      "variant": "basic",
+      "expected_answers": [
+        "404"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "The HTTP status code that indicates a resource was not found is **404**.\n\n### Explanation:\n- **404 Not Found**: This status code is returned by the server when it cannot find the requested resource at the specified URL. It is one of the most common HTTP error codes.\n\n### Other Related Status Codes:\n- **400 Bad Request**: The server cannot process the request due to client error.\n- **401 Unauthorized**: Authentication is required and has failed or not been provided.\n- **403 Forbidden**: The server understood the request but refuses to authorize it.\n- **500 Internal Server Error**: The server encountered an unexpected condition that prevented it from fulfilling the request.\n\nSo, the correct answer is **404**.",
+        "model": "qwen/qwen3.8-27b",
+        "provider": "freellmapi",
+        "latency_ms": 411.24,
+        "input_tokens": 24,
+        "output_tokens": 163,
+        "total_tokens": 187
+      }
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0029",
+      "question_id": "q004",
+      "question": "Which planet is known as the Red Planet?",
+      "variant": "basic",
+      "expected_answers": [
+        "Mars"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "The planet known as the Red Planet is **Mars**.",
+        "model": "openai/gpt-oss-20b",
+        "provider": "freellmapi",
+        "latency_ms": 493.03,
+        "input_tokens": 80,
+        "output_tokens": 45,
+        "total_tokens": 125
+      }
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0030",
+      "question_id": "q005",
+      "question": "What is the time complexity of binary search?",
+      "variant": "basic",
+      "expected_answers": [
+        "O(log n)",
+        "logarithmic"
+      ],
+      "passed": true,
+      "score": 1.0,
+      "evaluation_method": "keyword_match",
+      "response": {
+        "content": "**Binary search** is a classic divide\u2011and\u2011conquer algorithm that repeatedly halves the search interval until the target element is found (or the interval becomes empty).\n\n| Scenario | Time Complexity | Reason |\n|----------|-----------------|--------|\n| **Best case** (target is found on the first comparison) | **O(1)** | Only one comparison is needed. |\n| **Average case** | **O(log\u2082 n)** | On average, the algorithm performs about log\u2082\u202fn comparisons. |\n| **Worst case** (target not present or found at the last possible position) | **O(log\u2082 n)** | The interval is halved at each step until it becomes empty. |\n\n> **Overall time complexity:** **\u0398(log\u202fn)** (logarithmic time).\n\n---\n\n### Why logarithmic?\n\n- Each iteration reduces the size of the search interval by roughly half.\n- After *k* iterations, the interval size is `n / 2\u1d4f`.\n- When the interval size becomes 1 (or 0), we have `n / 2\u1d4f \u2264 1`, so `k \u2265 log\u2082 n`.\n- Thus the number of iterations (and comparisons) grows proportionally to `log\u2082 n`.\n\n---\n\n### Space Complexity\n\n- **Iterative implementation:** **O(1)** \u2013 only a few variables are used.\n- **Recursive implementation:** **O(log\u202fn)** \u2013 recursion depth equals the number of iterations.\n\n---\n\n### Practical Notes\n\n- Binary search requires the input to be **sorted** (or otherwise ordered) beforehand.\n- In practice, the constant factors are very small, making binary search extremely fast for large sorted arrays or lists.\n- If the data structure supports random access (e.g., arrays, vectors), binary search runs in O(log\u202fn). For linked lists, random access is O(n), so binary search is not efficient there.\n\n---\n\n**Bottom line:** Binary search runs in **logarithmic time**\u2014`O(log\u202fn)`\u2014making it one of the fastest search algorithms for sorted data.",
+        "model": "openai/gpt-oss-20b",
+        "provider": "freellmapi",
+        "latency_ms": 937.83,
+        "input_tokens": 80,
+        "output_tokens": 468,
+        "total_tokens": 548
+      }
+    }
+  ],
+  "errors": [
+    {
+      "identity": "varyx_live_4f39bee9_0001",
+      "question_id": "q010",
+      "error": "Unsupported experiment variant: Variant_1"
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0002",
+      "question_id": "q004",
+      "error": "Unsupported experiment variant: Variant_1"
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0004",
+      "question_id": "q008",
+      "error": "Unsupported experiment variant: Variant_1"
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0005",
+      "question_id": "q002",
+      "error": "Unsupported experiment variant: Variant_1"
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0006",
+      "question_id": "q006",
+      "error": "Unsupported experiment variant: Variant_1"
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0007",
+      "question_id": "q001",
+      "error": "Unsupported experiment variant: Variant_1"
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0010",
+      "question_id": "q002",
+      "error": "Unsupported experiment variant: Variant_1"
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0015",
+      "question_id": "q010",
+      "error": "Unsupported experiment variant: Variant_1"
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0016",
+      "question_id": "q006",
+      "error": "Unsupported experiment variant: Variant_1"
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0017",
+      "question_id": "q009",
+      "error": "Unsupported experiment variant: Variant_1"
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0018",
+      "question_id": "q007",
+      "error": "Unsupported experiment variant: Variant_1"
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0019",
+      "question_id": "q005",
+      "error": "Unsupported experiment variant: Variant_1"
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0020",
+      "question_id": "q005",
+      "error": "Unsupported experiment variant: Variant_1"
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0021",
+      "question_id": "q008",
+      "error": "Unsupported experiment variant: Variant_1"
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0024",
+      "question_id": "q008",
+      "error": "Unsupported experiment variant: Variant_1"
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0025",
+      "question_id": "q007",
+      "error": "Unsupported experiment variant: Variant_1"
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0027",
+      "question_id": "q009",
+      "error": "Unsupported experiment variant: Variant_1"
+    },
+    {
+      "identity": "varyx_live_4f39bee9_0028",
+      "question_id": "q003",
+      "error": "Unsupported experiment variant: Variant_1"
+    }
+  ],
+  "summary": {
+    "run_id": "4f39bee9",
+    "total_evaluations": 30,
+    "successful_evaluations": 12,
+    "execution_errors": 18,
+    "overall_accuracy": 100.0,
+    "variants": [
+      {
+        "variant": "basic",
+        "samples": 12,
+        "passed": 12,
+        "failed": 0,
+        "accuracy": 100.0,
+        "average_latency_ms": 429.4,
+        "average_tokens": 182.67,
+        "models": {
+          "qwen/qwen3.8-27b": 10,
+          "openai/gpt-oss-20b": 2
+        }
+      }
+    ]
+  }
+}

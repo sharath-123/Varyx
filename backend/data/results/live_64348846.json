@@ -1,0 +1,167 @@
+{
+  "run_id": "64348846",
+  "mode": "live",
+  "created_at": "2026-11-27T16:36:12.388497+00:00",
+  "evaluation_version": "v2",
+  "results": [],
+  "errors": [
+    {
+      "identity": "varyx_live_64348846_0001",
+      "question_id": "q002",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0002",
+      "question_id": "q005",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0003",
+      "question_id": "q006",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0004",
+      "question_id": "q003",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0005",
+      "question_id": "q010",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0006",
+      "question_id": "q003",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0007",
+      "question_id": "q007",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0008",
+      "question_id": "q007",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0009",
+      "question_id": "q009",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0010",
+      "question_id": "q001",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0011",
+      "question_id": "q003",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0012",
+      "question_id": "q007",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0013",
+      "question_id": "q008",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0014",
+      "question_id": "q002",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0015",
+      "question_id": "q010",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0016",
+      "question_id": "q009",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0017",
+      "question_id": "q010",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0018",
+      "question_id": "q005",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0019",
+      "question_id": "q008",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0020",
+      "question_id": "q004",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0021",
+      "question_id": "q005",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0022",
+      "question_id": "q004",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0023",
+      "question_id": "q006",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0024",
+      "question_id": "q001",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0025",
+      "question_id": "q004",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0026",
+      "question_id": "q001",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0027",
+      "question_id": "q006",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0028",
+      "question_id": "q002",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0029",
+      "question_id": "q008",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    },
+    {
+      "identity": "varyx_live_64348846_0030",
+      "question_id": "q009",
+      "error": "Feature 'prompt_strategy_v2' is disabled."
+    }
+  ],
+  "summary": {
+    "run_id": "64348846",
+    "total_evaluations": 30,
+    "successful_evaluations": 0,
+    "execution_errors": 30,
+    "overall_accuracy": null,
+    "variants": []
+  }
+}
