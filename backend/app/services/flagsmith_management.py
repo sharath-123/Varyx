@@ -24,3 +24,4 @@ class FlagsmithManagementService:
         )
 
         return ManagedFeature.model_validate(result)
+    
