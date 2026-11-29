@@ -8,6 +8,9 @@ from app.schemas.agent import ExperimentPlan
 
 from app.services.experiment_executor import ExperimentExecutor
 from app.services.analysis_payload import build_analysis_payload
+from app.services.flagsmith_management import (
+    FlagsmithManagementService,
+)
 
 
 def planning_node(state: ExperimentState) -> dict:
@@ -78,6 +81,11 @@ def execution_node(state: ExperimentState) -> dict:
     if type(execution_budget) is not int or not 10 <= execution_budget <= 100:
         raise ValueError("A valid execution budget is required.")
 
+    if state.get("configuration_verified") is not True:
+        raise ValueError(
+            "Experiment configuration has not been verified."
+        )
+    
     executor = ExperimentExecutor()
 
     results = executor.execute(
@@ -167,3 +175,65 @@ def route_approval(state: ExperimentState) -> str:
         if state.get("approved") is True
         else "rejected"
     )
+
+def management_node(state: ExperimentState) -> dict:
+
+    if state.get("approved") is not True:
+        raise ValueError(
+            "Management verification requires approval."
+        )
+
+    print("\n--- Flagsmith Management Verification ---")
+
+    try:
+
+        plan_data = state.get("plan")
+        if plan_data is None:
+            raise ValueError("Experiment plan is required for verification.")
+
+        plan = ExperimentPlan.model_validate(plan_data)
+
+        management = FlagsmithManagementService()
+
+        verification = management.verify_experiment(
+            plan=plan,
+            sample_size=20,
+        )
+
+        print(
+            f"Experiment ID: {verification.experiment_id}"
+        )
+
+        print(
+            f"Observed strategies: "
+            f"{verification.observed_strategies}"
+        )
+
+        print("Runtime configuration verified.")
+
+        return {
+            "verification": verification.model_dump(
+                mode="json"
+            ),
+            "configuration_verified": verification.verified,
+            "status": "configuration_verified",
+            "error": None,
+        }
+
+    except Exception as exc:
+
+        print(f"Verification failed: {exc}")
+
+        return {
+            "configuration_verified": False,
+            "status": "configuration_verification_failed",
+            "error": str(exc),
+        }
+
+
+def route_verification(state: ExperimentState) -> str:
+
+    if state.get("configuration_verified") is True:
+        return "verified"
+
+    return "failed"

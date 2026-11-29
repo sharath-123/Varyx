@@ -20,3 +20,7 @@ class ExperimentState(TypedDict):
     status: NotRequired[str]
 
     error: NotRequired[str | None]
+
+    verification: NotRequired[dict[str, Any]]
+
+    configuration_verified: NotRequired[bool]

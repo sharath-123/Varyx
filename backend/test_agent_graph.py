@@ -2,6 +2,7 @@ import json
 
 from uuid import uuid4
 
+from langchain_core.runnables import RunnableConfig
 from langgraph.types import Command
 
 from app.agents.graph import experiment_graph
@@ -23,7 +24,7 @@ def main():
 
     thread_id = uuid4().hex
 
-    config = {
+    config: RunnableConfig = {
         "configurable": {
             "thread_id": thread_id,
         }
@@ -120,6 +121,12 @@ def main():
         ),
         config=config,
     )
+
+    if result["status"] == "configuration_verification_failed":
+
+        print("\n--- Execution Blocked ---")
+        print("Reason:", result.get("error"))
+        return
 
     print("\n--- Experiment Results ---")
 
