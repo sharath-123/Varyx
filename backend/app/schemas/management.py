@@ -18,3 +18,23 @@ class ManagedFeature(BaseModel):
     variants: list[FeatureVariant] = Field(
         default_factory=list
     )
+
+class ExperimentVerification(BaseModel):
+
+    feature_name: str
+
+    feature_id: int
+
+    experiment_id: str
+
+    verified: bool
+
+    checked_identities: int
+
+    enrolled_identities: int
+
+    observed_strategies: dict[str, int]
+
+    checks: list[str]
+
+    warnings: list[str] = Field(default_factory=list)

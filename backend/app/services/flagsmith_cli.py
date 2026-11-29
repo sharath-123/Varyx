@@ -14,7 +14,7 @@ class FlagsmithCLI:
 
         if not self.executable:
             raise FlagsmithCLIError(
-                "FlagSMith CLI is not installed"
+                "FlagSmith CLI is not installed"
             )
 
     def execute(self, *args:str) -> Any:
@@ -24,6 +24,7 @@ class FlagsmithCLI:
             "--project",
             str(self.project_id),
             "--json",
+            "--no-input",
         ]
 
         try:

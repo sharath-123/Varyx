@@ -1,4 +1,4 @@
-# Environment and secrets
+# Environment variables
 .env
 .env.*
 !.env.example
@@ -6,26 +6,16 @@
 # Python
 .venv/
 __pycache__/
-*.pyc
 .pytest_cache/
-.ruff_cache/
-.mypy_cache/
+*.pyc
 
 # Frontend
 node_modules/
 dist/
-build/
+*.tsbuildinfo
 
-# IDE
-.vscode/
-.idea/
-
-# Generated experiment results
+# Experiment results
 backend/data/results/
 
 # Logs
 *.log
-
-# OS
-.DS_Store
-Thumbs.db
